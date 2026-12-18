@@ -9,7 +9,7 @@ This is the long version of my CV. The PDF has room for one page; this page has 
 - `index.html`: the whole page. Every project's details are in the page itself, so it also works without JavaScript and prints in full.
 - `assets/site.css`, `assets/site.js`: the look and the click-to-open project sheets. No frameworks, nothing loaded from other sites.
 - `assets/shots/`: real screenshots of my projects.
-- `assets/fonts/`: Sanchez (the font of my PDF CV) and Geist, both under the SIL Open Font Licence.
+- `assets/fonts/`: Sanchez (the font of my PDF CV) and Geist, both under the SIL Open Font License.
 - `cv.pdf`: the one-page CV, without my phone number and email address. Those are on the copy I send with applications.
 
 ## How it was made
